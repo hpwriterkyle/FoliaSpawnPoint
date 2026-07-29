@@ -1,0 +1,7 @@
+name: FoliaSpawnPoint
+version: ${version}
+main: me.opencodex.foliaspawnpoint.FoliaSpawnPointPlugin
+api-version: '1.21'
+folia-supported: true
+author: OpenCode
+description: Sends first-login players to a configured spawn location on Folia.

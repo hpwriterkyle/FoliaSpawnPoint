@@ -1,0 +1,21 @@
+# Location used for players who join the server for the first time.
+spawn:
+  world: world
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+# Delay after PlayerJoinEvent before teleporting. A small delay lets other login plugins finish setup.
+teleport-delay-ticks: 5
+
+# When true, the player is marked as handled before the teleport attempt.
+# Keep false if you want a failed teleport to be retried on the next login.
+mark-before-teleport: false
+
+# When true, the configured location is also stored as the player's bed spawn location.
+set-bed-spawn-location: false
+
+# Print debug lines for successful first-login teleports.
+debug: false
